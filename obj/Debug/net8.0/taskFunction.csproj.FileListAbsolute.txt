@@ -1,0 +1,15 @@
+D:\dotnet\csharpfundamental\cSharpFundamental\functions\bin\Debug\net8.0\taskFunction.exe
+D:\dotnet\csharpfundamental\cSharpFundamental\functions\bin\Debug\net8.0\taskFunction.deps.json
+D:\dotnet\csharpfundamental\cSharpFundamental\functions\bin\Debug\net8.0\taskFunction.runtimeconfig.json
+D:\dotnet\csharpfundamental\cSharpFundamental\functions\bin\Debug\net8.0\taskFunction.dll
+D:\dotnet\csharpfundamental\cSharpFundamental\functions\bin\Debug\net8.0\taskFunction.pdb
+D:\dotnet\csharpfundamental\cSharpFundamental\functions\obj\Debug\net8.0\taskFunction.GeneratedMSBuildEditorConfig.editorconfig
+D:\dotnet\csharpfundamental\cSharpFundamental\functions\obj\Debug\net8.0\taskFunction.AssemblyInfoInputs.cache
+D:\dotnet\csharpfundamental\cSharpFundamental\functions\obj\Debug\net8.0\taskFunction.AssemblyInfo.cs
+D:\dotnet\csharpfundamental\cSharpFundamental\functions\obj\Debug\net8.0\taskFunction.csproj.CoreCompileInputs.cache
+D:\dotnet\csharpfundamental\cSharpFundamental\functions\obj\Debug\net8.0\taskFunction.sourcelink.json
+D:\dotnet\csharpfundamental\cSharpFundamental\functions\obj\Debug\net8.0\taskFunction.dll
+D:\dotnet\csharpfundamental\cSharpFundamental\functions\obj\Debug\net8.0\refint\taskFunction.dll
+D:\dotnet\csharpfundamental\cSharpFundamental\functions\obj\Debug\net8.0\taskFunction.pdb
+D:\dotnet\csharpfundamental\cSharpFundamental\functions\obj\Debug\net8.0\taskFunction.genruntimeconfig.cache
+D:\dotnet\csharpfundamental\cSharpFundamental\functions\obj\Debug\net8.0\ref\taskFunction.dll
